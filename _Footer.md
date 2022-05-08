@@ -1,0 +1,1 @@
+[Home](Home) | [Configuration](Configuration) | Copyright © [QuickWrite](https://github.com/QuickWrite/) | ![CC-BY-SA 4.0](https://user-images.githubusercontent.com/54590845/167317154-32f1de8e-2f34-4874-ba20-72ad58384696.png) [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
